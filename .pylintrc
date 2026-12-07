@@ -1,0 +1,27 @@
+[MASTER]
+load-plugins=pylint_django
+ignore=migrations,tests
+
+[MESSAGES CONTROL]
+disable=
+    C0111,  
+    C0103,  
+    R0913,  
+    W0212,  
+    C0302,  
+
+[FORMAT]
+max-line-length=100
+
+[DESIGN]
+max-attributes=7
+max-arguments=6
+
+[VARIABLES]
+dummy-variables-rgx=_
+
+[BASIC]
+good-names=i,j,k,ex,Run,_
+
+[LOGGING]
+logging-format-style=new
